@@ -23196,6 +23196,327 @@ html body {
   padding-right: 0!important;
   background: #05070d!important;
 }
+
+body #gb-top .gb-top__pre {
+  color: #fff!important;
+  font-weight: 600!important;
+  font-size: clamp(22px,2.7vw,40px)!important;
+  line-height: 1.2!important;
+  margin: 0 0 6px!important;
+}
+
+body .ps-bad .ps-bad__pre {
+  color: #fff!important;
+  font-weight: 600!important;
+  font-size: clamp(20px,2.5vw,36px)!important;
+  line-height: 1.25!important;
+  margin: 0 0 8px!important;
+}
+
+@media (max-width:768px) {
+body #ps-bad2 .ps-bad__a {
+  font-size: 11vw!important;
+}
+}
+
+body nav.navbar div.nav-cta-container a.nav-pilot-btn {
+  color: #fff !important;
+}
+
+body #gb-top .gb-top__pre {
+  color: #fff !important;
+}
+
+body #solution .sx-tag {
+  display: inline-block;
+  background: #FF4B2B;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 6px 16px;
+  border-radius: 99px;
+  margin: 0 0 16px;
+}
+
+body #solution .sx-row {
+  display: flex;
+  gap: 12px;
+  margin: 26px 0 0;
+  flex-wrap: wrap;
+}
+
+body #solution .sx-f {
+  background: rgba(5,7,13,.72);
+  border: 1px solid rgba(255,75,43,.55);
+  border-radius: 16px;
+  padding: 14px 18px;
+  width: 200px;
+  text-align: start;
+}
+
+body #solution .sx-n {
+  color: #fff;
+  font-weight: 800;
+  font-size: 28px;
+  line-height: 1.15;
+}
+
+body #solution .sx-d {
+  color: #C4CAD6;
+  font-size: 16px;
+  line-height: 1.35;
+  margin-top: 4px;
+}
+
+body #solution .sx-turn {
+  height: 190px;
+  background: linear-gradient(175deg,#05070d 49.6%,#F0812B 49.8%,#F0812B 52.4%,#F4F5F7 52.6%);
+}body #solution .sx-sol{background: #F4F5F7;color: #0F1626;padding: 30px 24px 90px;}html[dir="rtl"] body #solution .sx-sol{direction: rtl;}
+
+body #solution .sx-in {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+body #solution .sx-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px;
+  align-items: center;
+}
+
+body #solution .sx-tag2 {
+  background: #F0812B;
+}
+
+body #solution .sx-h {
+  font-weight: 800;
+  font-size: clamp(44px,6vw,84px);
+  line-height: 1.05;
+  color: #0F1626;
+}
+
+body #solution .sx-h2 {
+  color: #D9620F;
+}
+
+body #solution .sx-p {
+  font-size: 22px;
+  line-height: 1.5;
+  color: #3E485C;
+  margin-top: 18px;
+}
+
+body #solution .sx-pic {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  object-position: 22% 50%;
+  border-radius: 28px;
+  display: block;
+}
+
+body #solution .sx-tb {
+  margin-top: 44px;
+  background: #fff;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(15,22,38,.1);
+}
+
+body #solution .sx-tr {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1.3fr;
+  align-items: center;
+  border-top: 1px solid #E3E6EB;
+}
+
+body #solution .sx-tr>div {
+  padding: 20px 26px;
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+body #solution .sx-th {
+  border-top: 0;
+}
+
+body #solution .sx-k {
+  font-weight: 700;
+  color: #0F1626;
+}
+
+body #solution .sx-a {
+  color: #6A7284;
+}
+
+body #solution .sx-b {
+  color: #0F1626;
+  font-weight: 800;
+  background: #FFF1E6;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+}
+
+body #solution .sx-th .sx-a {
+  color: #D8371A;
+  font-weight: 800;
+}
+
+body #solution .sx-th .sx-b {
+  background: #F0812B;
+  color: #fff;
+}
+
+body #solution .sx-cta {
+  text-align: center;
+  margin-top: 44px;
+}
+
+body #solution .sx-btn {
+  display: inline-block!important;
+  background: #F0812B!important;
+  color: #fff!important;
+  font-weight: 700!important;
+  font-size: 20px!important;
+  padding: 18px 44px!important;
+  border-radius: 99px!important;
+  text-decoration: none!important;
+}body #solution .sx-open{background: #05070d;min-height: 78vh;display: flex;flex-direction: column;align-items: center;justify-content: center;text-align: center;padding: 110px 20px 60px;}html[dir="rtl"] body #solution .sx-open{direction: rtl;}
+
+body #solution .sx-o1 {
+  color: #fff;
+  font-weight: 800;
+  font-size: clamp(42px,7vw,96px);
+  line-height: 1.08;
+}
+
+body #solution .sx-o2 {
+  color: #FF4B2B;
+}
+
+body #gb-top .gb-top__pre {
+  color: #fff !important;
+}
+
+body #solution #ps-cmp {
+  height: 480px!important;
+  min-height: 0!important;
+  margin: 56px 0 0!important;
+  border-radius: 28px!important;
+  overflow: hidden!important;
+  position: relative!important;
+  width: 100%!important;
+}
+
+body #solution #ps-cmp .sx-lb {
+  position: absolute;
+  bottom: 22px;
+  z-index: 3;
+  font-weight: 800;
+  font-size: 22px;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 99px;
+  pointer-events: none;
+}
+
+body #solution #ps-cmp .sx-lb1 {
+  left: 22px;
+  background: #FF4B2B;
+}
+
+body #solution #ps-cmp .sx-lb2 {
+  right: 22px;
+  background: #F0812B;
+}
+
+body #solution .sx-cap {
+  text-align: center;
+  color: #6A7284;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+@media (max-width:768px) {
+body #solution .sx-turn {
+  height: 110px;
+}
+
+body #solution .sx-top {
+  grid-template-columns: 1fr;
+  gap: 26px;
+}
+
+body #solution .sx-tag {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+body #solution .sx-row {
+  gap: 8px;
+  margin-top: 16px;
+  flex-wrap: nowrap;
+}
+
+body #solution .sx-f {
+  padding: 10px;
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+}
+
+body #solution .sx-n {
+  font-size: 20px;
+}
+
+body #solution .sx-d {
+  font-size: 14px;
+}
+
+body #solution .sx-tb {
+  margin-top: 26px;
+  border-radius: 20px;
+}
+
+body #solution .sx-tr {
+  grid-template-columns: .8fr 1.1fr 1.1fr;
+}
+
+body #solution .sx-tr>div {
+  padding: 14px 10px;
+  font-size: 16px;
+}
+
+body #solution .sx-p {
+  font-size: 18px;
+}
+
+body #solution #ps-cmp {
+  height: 360px!important;
+  margin-top: 34px!important;
+  border-radius: 20px!important;
+}
+
+body #solution #ps-cmp .sx-lb {
+  font-size: 16px;
+  padding: 8px 14px;
+  bottom: 14px;
+}
+
+body #solution #ps-cmp .sx-lb1 {
+  left: 12px;
+}
+
+body #solution #ps-cmp .sx-lb2 {
+  right: 12px;
+}
+
+body #solution .ps-bad {
+  min-height: 660px!important;
+}
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,

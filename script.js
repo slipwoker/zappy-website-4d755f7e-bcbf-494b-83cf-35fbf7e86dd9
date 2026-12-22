@@ -1233,6 +1233,23 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 })();
 /* ZAPPY_CUSTOM_JS_END:02713b1198cb */
 
+/* ZAPPY_CUSTOM_JS_START:3e16e6e74250 */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function(){var r=document.querySelector('#ps-cmp .ps-cmp__range');if(!r||r.dataset.auto)return;r.dataset.auto='1';r.step='any';var T=14000,A=35,ph=0,last=0,hold=0,was=false;function rel(){if(hold===Infinity)hold=performance.now()+2000}r.addEventListener('pointerdown',function(){hold=Infinity});window.addEventListener('pointerup',rel);window.addEventListener('pointercancel',rel);r.addEventListener('keydown',function(){hold=performance.now()+2000});function tick(t){var dt=Math.min(t-last,50);last=t;if(t<hold){was=true}else if(r.offsetWidth){if(was){was=false;ph=Math.asin(Math.max(-1,Math.min(1,(r.value-50)/A)))}ph+=dt*2*Math.PI/T;r.value=50+A*Math.sin(ph);r.dispatchEvent(new Event('input',{bubbles:true}))}requestAnimationFrame(tick)}requestAnimationFrame(tick)})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:3e16e6e74250 */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){
