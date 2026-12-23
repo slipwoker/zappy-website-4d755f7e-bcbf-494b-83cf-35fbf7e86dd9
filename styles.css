@@ -23856,6 +23856,76 @@ body #about #st .st-w {
   width: min(56vw,25vh)!important;
 }
 }
+
+body #gb-doors .gd-bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 38% 45%,#16233f,#070a12 70%);
+}
+
+body #gb-doors .gd {
+  position: absolute;
+  left: 12%;
+  top: 7%;
+  height: 80%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(from 20deg,#10141c,#5a6478,#e8ecf2 14%,#5a6478 22%,#10141c 40%,#2a3140 52%,#aeb6c4 64%,#e8ecf2 68%,#5a6478 78%,#10141c);
+}
+
+body #gb-doors .gd-f {
+  position: absolute;
+  inset: 5%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 35%,#2c313b,#12151b 75%);
+}
+
+body #gb-doors .gd-k {
+  position: absolute;
+  inset: 11%;
+  border-radius: 50%;
+  background: conic-gradient(from 224deg,#eef1f5 0 187deg,#FF6A1F 187deg 272deg,transparent 272deg);
+  -webkit-mask: repeating-conic-gradient(from 224deg,#000 0 2deg,transparent 2deg 13.5deg),radial-gradient(closest-side,transparent 84%,#000 84.5%);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+
+body #gb-doors .gd-n {
+  position: absolute;
+  left: 37%;
+  top: 49%;
+  width: 44%;
+  height: 2.2%;
+  background: #FF6A1F;
+  clip-path: polygon(0 12%,29.5% 0,100% 40%,100% 60%,29.5% 100%,0 88%);
+  transform-origin: 29.5% 50%;
+  transform: rotate(-20deg);
+  transition: transform .8s;
+}
+
+body #gb-doors .gb-door:hover .gd-n {
+  transform: rotate(13deg);
+}
+
+body #gb-doors .gd-c {
+  position: absolute;
+  inset: 47%;
+  border-radius: 50%;
+  background: #AEB6C4;
+}
+
+@media (max-width:768px) {
+body #gb-doors .gd {
+  left: 28%;
+  height: 70%;
+}
+}
+/* zappy-self-heal */
+body #gb-doors .gd { left: 12% !important; }
+body #gb-doors .gd { height: 80% !important; }
+body #gb-doors .gd-k { -webkit-mask: repeating-conic-gradient(from 224deg,#000 0 2deg,transparent 2deg 13.5deg),radial-gradient(closest-side,transparent 84%,#000 84.5%) !important; }
+body #gb-doors .gd-k { -webkit-mask-composite: source-in !important; }
+
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
